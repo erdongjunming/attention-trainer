@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+records.db
+error_log.txt
+theme_preferences.json
+.superpowers/
